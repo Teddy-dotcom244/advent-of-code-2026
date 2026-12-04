@@ -1,0 +1,16 @@
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\bin\Debug\net11.0\TheBiggestAmountist.exe
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\bin\Debug\net11.0\TheBiggestAmountist.deps.json
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\bin\Debug\net11.0\TheBiggestAmountist.runtimeconfig.json
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\bin\Debug\net11.0\TheBiggestAmountist.runtimeconfig.dev.json
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\bin\Debug\net11.0\TheBiggestAmountist.dll
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\bin\Debug\net11.0\TheBiggestAmountist.pdb
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBiggestAmountist.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBiggestAmountist.AssemblyInfoInputs.cache
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBiggestAmountist.AssemblyInfo.cs
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBiggestAmountist.csproj.CoreCompileInputs.cache
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBiggestAmountist.dll
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\refint\TheBiggestAmountist.dll
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBiggestAmountist.pdb
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBiggestAmountist.genruntimeconfig.cache
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\ref\TheBiggestAmountist.dll
+C:\Users\Theodor\Documents\Coding\c#\BiggestAmountList\TheBiggestAmountist\obj\Debug\net11.0\TheBigge.5CD34489.Up2Date
